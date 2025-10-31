@@ -1,0 +1,34 @@
+[package]
+name = "time_graph_test"
+version = "1.0.0"
+authors = ["Axel West"]
+edition = "2024"
+
+[dependencies]
+ahash = "0.8.11"
+bit-vec = "0.8.0"
+bit-vec_serde = "0.6.0"
+chrono = "0.4.42"
+clap = { version = "4.5.50", features = ["derive"] }
+cmov = "0.3.1"
+divisors = "0.2.1"
+fixedbitset = "0.5.7"
+function_name = "0.3"
+hashbrown = "0.16.0"
+itertools = "0.10.5"
+lazy_static = "1.5.0"
+num = "0.4.3"
+num-integer = "0.1.46"
+num-primes = "0.3.0"
+num-rational = "0.4.2"
+num-traits = "0.2.19"
+prime-factor = "0.6.2"
+prime_factorization = "1.0.5"
+primes = "0.4.0"
+rand = "0.9.0"
+raw-cpuid = "11.6.0"
+seize = "0.2.5"
+serde = { version = "1.0.210", features = ["derive"] }
+thread_local = "1.1.7"
+time-graph = "0.3.2"
+time-graph-macros = "0.3.2"
